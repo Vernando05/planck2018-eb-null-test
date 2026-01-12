@@ -2,7 +2,7 @@
 
 This repository contains the analysis code and notebooks used in the paper:
 
-> V. Simbolon, *Constraints on large-scale CMB EB correlations from Planck polarization*.
+> *Constraints on large-scale CMB EB correlations from Planck polarization*.
 
 The analysis performs conservative, model-independent null tests of large-scale parity-odd
 EB correlations using Planck 2018 polarization data.
@@ -51,8 +51,3 @@ constraints.
 ## License
 
 This code is released under the MIT License. See `LICENSE` for details.
-
-## Preprint
-Simbolon, V. (2026).
-Constraints on large-scale CMB EB correlations from Planck polarization.
-Zenodo. https://doi.org/10.5281/zenodo.18136369

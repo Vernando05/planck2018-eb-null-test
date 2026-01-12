@@ -9,10 +9,10 @@ abstract: >
   “Constraints on large-scale CMB EB correlations from Planck polarization”.
 message: "If you use this code, please cite it as below."
 authors:
-  - given-names: Vernando
-    family-names: Simbolon
-    affiliation: Independent researcher
-    orcid: https://orcid.org/0009-0004-5040-2216
+  - given-names: XXXX
+    family-names: XXXX
+    affiliation: XXXX
+    orcid: XXXX
 keywords:
   - Cosmic microwave background
   - CMB polarization
